@@ -47,8 +47,8 @@ class M73progressPlugin(
     def on_event(self, event, payload):
         if event == Events.PRINT_STARTED or event == Events.PRINT_DONE:
             # Firmware manages progress bar when printing from SD card
-            if payload.get("origin", "") == "sdcard":
-                return
+            #if payload.get("origin", "") == "sdcard":
+                #return
 
         if event == Events.PRINT_STARTED:
             self._progress.reset()
