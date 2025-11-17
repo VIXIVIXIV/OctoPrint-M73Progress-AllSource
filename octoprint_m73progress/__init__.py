@@ -45,7 +45,7 @@ class M73progressPlugin(
         self.progress_from_time = settings.get_boolean(["progress_from_time"])
 
     def on_event(self, event, payload):
-        if event == Events.PRINT_STARTED or event == Events.PRINT_DONE:
+        #if event == Events.PRINT_STARTED or event == Events.PRINT_DONE:
             # Firmware manages progress bar when printing from SD card
             #if payload.get("origin", "") == "sdcard":
                 #return
@@ -61,8 +61,8 @@ class M73progressPlugin(
             return
 
         # Firmware manages progress bar when printing from SD card
-        if storage == "sdcard":
-            return
+        #if storage == "sdcard":
+            #return
 
         progress = 0.0
         time_left = None
